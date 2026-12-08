@@ -1,0 +1,51 @@
+,review,ps,result
+0,Absolutely thrilling! Tom Cruise never disappoints.,"{'neg': 0.0, 'neu': 0.405, 'pos': 0.595, 'compound': 0.7067}",positive
+1,"Too many stunts, not enough story.","{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+2,A visual spectacle with a gripping plot.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+3,"Just average, nothing special.","{'neg': 0.429, 'neu': 0.571, 'pos': 0.0, 'compound': -0.3089}",negative
+4,Terrible acting from the supporting cast.,"{'neg': 0.31, 'neu': 0.4, 'pos': 0.29, 'compound': -0.0516}",negative
+5,Loved every minute of it!,"{'neg': 0.0, 'neu': 0.488, 'pos': 0.512, 'compound': 0.636}",positive
+6,Mediocre at best.,"{'neg': 0.0, 'neu': 0.323, 'pos': 0.677, 'compound': 0.6369}",positive
+7,Tom Cruise is a legend!,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+8,Didn't live up to the hype.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+9,Well-paced and entertaining.,"{'neg': 0.0, 'neu': 0.408, 'pos': 0.592, 'compound': 0.4404}",positive
+10,The action sequences were mind-blowing!,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+11,Felt repetitive and predictable.,"{'neg': 0.4, 'neu': 0.6, 'pos': 0.0, 'compound': -0.25}",negative
+12,Solid performances throughout.,"{'neg': 0.0, 'neu': 0.556, 'pos': 0.444, 'compound': 0.1531}",positive
+13,I didn't like it at all.,"{'neg': 0.345, 'neu': 0.655, 'pos': 0.0, 'compound': -0.2755}",negative
+14,"It was okay, neither good nor bad.","{'neg': 0.447, 'neu': 0.375, 'pos': 0.178, 'compound': -0.4357}",negative
+15,Best installment in the series so far!,"{'neg': 0.0, 'neu': 0.572, 'pos': 0.428, 'compound': 0.6696}",positive
+16,Weak storyline dragged the movie down.,"{'neg': 0.506, 'neu': 0.494, 'pos': 0.0, 'compound': -0.4767}",negative
+17,Impressive cinematography and direction.,"{'neg': 0.0, 'neu': 0.476, 'pos': 0.524, 'compound': 0.5106}",positive
+18,Not as good as the previous one.,"{'neg': 0.286, 'neu': 0.714, 'pos': 0.0, 'compound': -0.3412}",negative
+19,The movie was decent.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+20,A fun ride from start to finish.,"{'neg': 0.0, 'neu': 0.602, 'pos': 0.398, 'compound': 0.5106}",positive
+21,Characters lacked depth and emotion.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+22,One of the best action movies this year!,"{'neg': 0.0, 'neu': 0.609, 'pos': 0.391, 'compound': 0.6696}",positive
+23,The plot didn't make any sense.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+24,Great soundtrack and background score.,"{'neg': 0.0, 'neu': 0.494, 'pos': 0.506, 'compound': 0.6249}",positive
+25,I expected more from this franchise.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+26,Surprisingly better than I thought.,"{'neg': 0.0, 'neu': 0.282, 'pos': 0.718, 'compound': 0.6249}",positive
+27,Slow beginning but amazing ending.,"{'neg': 0.0, 'neu': 0.435, 'pos': 0.565, 'compound': 0.7351}",positive
+28,Too long and poorly edited.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+29,Dialogue felt natural and engaging.,"{'neg': 0.0, 'neu': 0.38, 'pos': 0.62, 'compound': 0.5994}",positive
+30,Some scenes were unnecessary.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+31,A lovable cast with strong chemistry.,"{'neg': 0.0, 'neu': 0.291, 'pos': 0.709, 'compound': 0.8074}",positive
+32,"Way too predictable, saw every twist coming.","{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+33,A visually beautiful mess.,"{'neg': 0.338, 'neu': 0.135, 'pos': 0.527, 'compound': 0.34}",positive
+34,Exceeded all expectations!,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+35,The humor felt forced.,"{'neg': 0.423, 'neu': 0.282, 'pos': 0.296, 'compound': -0.2263}",negative
+36,Perfect balance of action and emotion.,"{'neg': 0.0, 'neu': 0.575, 'pos': 0.425, 'compound': 0.5719}",positive
+37,Didn't feel connected to the characters.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+38,One of the dullest movies I've seen.,"{'neg': 0.31, 'neu': 0.69, 'pos': 0.0, 'compound': -0.4019}",negative
+39,A refreshing take on the genre.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+40,"Couldn't stop laughing, great comedy moments.","{'neg': 0.481, 'neu': 0.162, 'pos': 0.356, 'compound': -0.3682}",negative
+41,The villain was forgettable.,"{'neg': 0.545, 'neu': 0.455, 'pos': 0.0, 'compound': -0.5574}",negative
+42,Amazing direction and tight screenplay.,"{'neg': 0.0, 'neu': 0.513, 'pos': 0.487, 'compound': 0.5859}",positive
+43,Story lacked originality.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+44,A masterpiece from start to finish.,"{'neg': 0.0, 'neu': 0.494, 'pos': 0.506, 'compound': 0.6249}",positive
+45,The pacing was terrible.,"{'neg': 0.508, 'neu': 0.492, 'pos': 0.0, 'compound': -0.4767}",negative
+46,Brilliant buildup but disappointing climax.,"{'neg': 0.443, 'neu': 0.309, 'pos': 0.247, 'compound': -0.4404}",negative
+47,Strong character development throughout.,"{'neg': 0.0, 'neu': 0.476, 'pos': 0.524, 'compound': 0.5106}",positive
+48,Nothing memorable about this movie.,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
+49,A must-watch for fans of the series!,"{'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}",neutral
